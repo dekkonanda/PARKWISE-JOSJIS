@@ -1,0 +1,29 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tiket PARKWISE</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="topbar"><a class="brand" href="/"><span class="brand-mark">P</span><span>PARKWISE<small>SMART PARKING SYSTEM</small></span></a><a class="back-link" href="/">Kembali</a></header>
+<main class="shell ticket-page">
+  <div class="ticket-heading"><span class="eyebrow">YOUR DESTINATION</span><h1>Ikuti jalur menuju<br><em id="destinationTitle">slot parkir</em></h1><p id="ticketSub">Tiket parkir PARKWISE</p></div>
+  <section class="navigation-layout">
+    <div class="map-card"><div class="map-top"><span>DENAH AREA PARKIR</span><span class="map-live">● LIVE MAP</span></div>
+      <svg id="parkingMap" viewBox="0 0 700 430" role="img" aria-label="Denah parkir skematis">
+        <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e9eef4" stroke-width="1"/></pattern></defs>
+        <rect x="0" y="0" width="700" height="430" rx="18" fill="url(#grid)"/>
+        <path d="M55 350 H645 V235 H405 V90 H55 Z" fill="none" stroke="#d6dee8" stroke-width="74" stroke-linejoin="round"/>
+        <path d="M55 350 H645 V235 H405 V90 H55" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="12 12"/>
+        <g class="gate"><rect x="22" y="320" width="68" height="60" rx="8" fill="#112c4a"/><path d="M35 350h44" stroke="#ffb84d" stroke-width="6"/><text x="56" y="400" text-anchor="middle">GERBANG</text></g>
+        <g id="routePath"><path id="routeLine" d="" fill="none" stroke="#2378ed" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 10"/></g>
+        <g class="parking-bay" id="bayA1"><rect x="475" y="34" width="150" height="76" rx="10"/><text x="550" y="80">A1</text></g>
+        <g class="parking-bay" id="bayA2"><rect x="475" y="130" width="150" height="76" rx="10"/><text x="550" y="176">A2</text></g>
+        <g class="parking-bay" id="bayA3"><rect x="475" y="226" width="150" height="76" rx="10"/><text x="550" y="272">A3</text></g>
+        <circle cx="55" cy="350" r="13" fill="#ffb84d" stroke="#fff" stroke-width="5"/>
+        <text x="112" y="385" class="map-caption">MULAI DARI GERBANG</text>
+      </svg>
+      <div class="map-foot">Denah ini merupakan ilustrasi jalur prototipe. Sesuaikan posisi jalur dengan tata letak maket parkir sebenarnya.</div>
+    </div>
+    <aside class="nav-side">
+      <div class="destination-card"><span class="eyebrow">TUJUAN PARKIR</span><strong id="targetSlot">A1</strong><span id="ticketCode">Tiket</span></div>
+      <div class="instruction-card"><span class="eyebrow">PETUNJUK BERIKUTNYA</span><p id="instruction">Mulai dari gerbang dan ikuti jalur biru.</p><div class="nav-actions"><button id="repeatVoice" class="btn btn-primary">▶ Dengarkan</button><button id="voiceToggle" class="btn btn-light">Suara: ON</button></div><label class="voice-label">Kecepatan suara <input id="voiceRate" type="range" min=".75" max="1.05" step=".05" value=".9"></label></div>
+      <div class="tip-card">🚗 <span>Ikuti jalur pada denah dan tetap perhatikan kondisi area parkir.</span></div>
+    </aside>
+  </section>
+  <div class="ticket-status" id="arrivalStatus">Menunggu kendaraan terdeteksi oleh sensor slot...</div>
+</main><footer>© 2026 PARKWISE · Drive safely</footer><script src="/ticket.js"></script></body></html>

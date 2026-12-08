@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b32"><title>PARKWISE — Smart Parking</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">P</span><span>PARKWISE<small>SMART PARKING SYSTEM</small></span></a>
+  <nav><a href="#cara">Cara Kerja</a><a href="/admin-login">Admin</a></nav>
+</header>
+<main class="shell">
+  <section class="hero">
+    <div><span class="eyebrow">SMART • SIMPLE • SEAMLESS</span><h1>Parkir lebih mudah,<br><em>tanpa berputar-putar.</em></h1>
+    <p>Pilih slot yang tersedia, dapatkan tiket QR, lalu ikuti panduan menuju tempat parkir.</p>
+    <div class="live-pill"><i></i><span id="connectionText">Menghubungkan sistem...</span></div></div>
+    <div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="car">🚙</div><div class="art-label">PARK<br>SMART</div></div>
+  </section>
+  <section class="section-head"><div><span class="eyebrow">LIVE PARKING</span><h2>Pilih tempat parkir</h2><p>Pantau kondisi slot secara langsung.</p></div><div class="legend"><span><i class="free"></i>Kosong</span><span><i class="reserved"></i>Dipesan</span><span><i class="occupied"></i>Terisi</span></div></section>
+  <section id="slotGrid" class="slot-grid">
+    <article class="slot-card skeleton">Memuat status slot...</article>
+  </section>
+  <section class="booking-panel">
+    <div><span class="eyebrow">YOUR PARKING</span><h2 id="selectionTitle">Belum ada slot dipilih</h2><p id="selectionDesc">Pilih salah satu slot berwarna hijau untuk melanjutkan.</p></div>
+    <button id="enterBtn" class="btn btn-primary" disabled>ENTER <span>→</span></button>
+  </section>
+  <p id="notice" class="notice" role="status"></p>
+  <section id="ticketResult" class="ticket-result hidden"></section>
+  <section id="cara" class="how-section"><span class="eyebrow">HOW IT WORKS</span><h2>Parkir dalam tiga langkah</h2>
+    <div class="steps"><article><b>01</b><h3>Pilih slot</h3><p>Pilih lokasi parkir yang tersedia dari layar.</p></article><article><b>02</b><h3>Scan tiket QR</h3><p>Simpan tiket dan pindai QR menggunakan HP.</p></article><article><b>03</b><h3>Ikuti navigasi</h3><p>Lihat jalur dan dengarkan arahan suara menuju slot.</p></article></div>
+  </section>
+</main>
+<footer>© 2026 PARKWISE · Smart Parking Prototype</footer>
+<script src="/app.js"></script>
+</body></html>
